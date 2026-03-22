@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Calorie App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍏 Vkus AI</h1>
+
+<div class="card">
+  <h2>2100</h2>
+  <p>Калорій залишилось</p>
+</div>
+
+<button onclick="addFood()">+ Додати їжу</button>
+
+<script src="app.js"></script>
+</body>
+</html>
